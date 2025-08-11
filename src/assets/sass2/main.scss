@@ -1,0 +1,42 @@
+// arti-build.scss — the entry point for SCSS build
+
+// Required for variable-based import
+// $theme-name: "#{import.meta.env.VITE_THEME_NAME}"; // Not valid — needs workaround
+
+// TEMPORARY FIX: Set a dummy value; real import is handled by Vite's `additionalData`
+// $theme-name: "theme1";
+
+// You can safely import shared styles
+// @import "artiqui/assets/sass/abstracts/functions";
+// @import "artiqui/assets/sass/base/base";    
+
+// THEME will be injected dynamically by Vite, no need to hardcode this:
+
+// 
+
+// .app {
+//   font-family: Avenir, Helvetica, Arial, sans-serif;
+//   -webkit-font-smoothing: antialiased;
+//   -moz-osx-font-smoothing: grayscale;
+//   text-align: center;
+//   color: $primary-base;
+//   margin-top: 60px;
+// }
+
+@import 'artiqui/assets/sass/main.scss';
+@import '@/assets/sass/main.scss';
+
+
+
+
+
+
+
+
+
+
+
+// @import "artiqui/assets/sass/themes/theme1";
+// @import "artiqui/assets/sass/main.scss";
+
+// @import "~artiqui/assets/sass/main.scss";
